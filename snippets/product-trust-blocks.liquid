@@ -24,7 +24,11 @@ Supported variables
 
         {%- if item_text != blank -%}
           <li class="trust-list__item">
-            <span class="trust-list__icon">{%- render 'icon' with block.settings[icon_key], width: 20, height: 20 -%}</span>
+            {%- if block.settings.style == 'checks' -%}
+              <span class="trust-list__icon"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            {%- elsif block.settings.style != 'pills' -%}
+              <span class="trust-list__icon">{%- render 'icon' with block.settings[icon_key], width: 20, height: 20 -%}</span>
+            {%- endif -%}
             <span>{{ item_text }}</span>
           </li>
         {%- endif -%}
@@ -32,7 +36,7 @@ Supported variables
     {%- endcapture -%}
 
     {%- if items != blank -%}
-      <ul class="trust-list {% if block.settings.style == 'pills' %}trust-list--pills{% endif %}" role="list">
+      <ul class="trust-list trust-list--{{ block.settings.style }}" role="list">
         {{- items -}}
       </ul>
     {%- endif -%}

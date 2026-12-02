@@ -27,24 +27,31 @@
   color: rgb(var(--accent));
 }
 
+/* Small grey tags above the title */
 .trust-list--pills {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-2);
+  gap: 6px;
 }
 
 .trust-list--pills .trust-list__item {
-  gap: var(--spacing-1-5);
-  padding: var(--spacing-1) var(--spacing-2-5);
-  border-radius: var(--rounded-full);
-  background: rgb(var(--text-primary) / .06);
-  font-size: var(--text-xs);
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: #eeeeee;
+  color: #2e2f3c;
+  font-size: 10px;
   font-weight: bold;
+  line-height: 20px;
 }
 
-.trust-list--pills .trust-list__icon svg {
-  width: 16px;
-  height: 16px;
+/* Short benefit list with filled check marks */
+.trust-list--checks {
+  gap: 10px;
+}
+
+.trust-list--checks .trust-list__item {
+  gap: 10px;
+  font-size: 14px;
 }
 
 /* ---------- Product page: delivery estimate ---------- */
@@ -52,17 +59,16 @@
 .delivery-box {
   display: flex;
   align-items: flex-start;
-  gap: var(--spacing-3);
+  gap: var(--spacing-2-5);
   padding: var(--spacing-3) var(--spacing-4);
   border: 2px solid rgb(var(--accent));
-  border-radius: var(--rounded-sm);
-  background: rgb(var(--accent) / .05);
+  border-radius: 8px;
+  background: #ffffff;
 }
 
 .delivery-box__icon {
   display: inline-flex;
   flex-shrink: 0;
-  margin-block-start: 2px;
   color: rgb(var(--accent));
 }
 
@@ -72,18 +78,19 @@
 }
 
 .delivery-box__title {
-  font-size: var(--text-sm);
+  color: #474747;
+  font-size: 14px;
   font-weight: bold;
 }
 
 .delivery-box__text,
 .delivery-box__subtext {
-  font-size: var(--text-sm);
+  font-size: 13px;
   line-height: 1.45;
 }
 
 .delivery-box__text strong {
-  color: rgb(var(--success-text));
+  color: rgb(var(--accent));
 }
 
 .delivery-box__subtext {

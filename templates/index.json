@@ -12,65 +12,42 @@
     "hero": {
       "type": "slideshow",
       "blocks": {
-        "slide_living": {
+        "slide_main": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/img1_a1cd07d9-0a4f-4ec2-97b8-38966ec2c755.png",
-            "mobile_image": "shopify://shop_images/img1_a1cd07d9-0a4f-4ec2-97b8-38966ec2c755.png",
+            "image": "shopify://shop_images/metalzy-hero-d.jpg",
+            "mobile_image": "shopify://shop_images/metalzy-hero-m.jpg",
             "content_max_width": 620,
             "mobile_text_position": "place-self-end-start text-start",
             "desktop_text_position": "sm:place-self-center-start sm:text-start",
-            "subheading": "Nouvelle collection",
-            "title": "Une maison qui vous ressemble",
+            "subheading": "",
+            "title": "",
             "heading_tag": "h1",
-            "button_text": "Découvrir nos lampes",
-            "button_link": "shopify://collections/lamps",
+            "button_text": "",
+            "button_link": "shopify://collections/all",
             "text_color": "#ffffff",
-            "button_background": "#4a6741",
-            "button_text_color": "#ffffff",
+            "button_background": "",
+            "button_text_color": "",
             "overlay_color": "#000000",
-            "overlay_opacity": 35,
-            "background": "",
-            "background_gradient": ""
-          }
-        },
-        "slide_kitchen": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/img5_174997a5-d006-46a3-abae-74a9dd89538e.png",
-            "mobile_image": "shopify://shop_images/img5_174997a5-d006-46a3-abae-74a9dd89538e.png",
-            "content_max_width": 620,
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_text_position": "sm:place-self-center-start sm:text-start",
-            "subheading": "Cuisine",
-            "title": "Le plaisir de cuisiner, au quotidien",
-            "heading_tag": "h2",
-            "button_text": "Voir la collection Cuisine",
-            "button_link": "shopify://collections/kitchen",
-            "text_color": "#ffffff",
-            "button_background": "#4a6741",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 35,
+            "overlay_opacity": 0,
             "background": "",
             "background_gradient": ""
           }
         }
       },
       "block_order": [
-        "slide_living",
-        "slide_kitchen"
+        "slide_main"
       ],
       "settings": {
-        "full_width": true,
+        "full_width": false,
         "allow_transparent_header": false,
         "show_initial_transition": false,
-        "image_size": "lg",
+        "image_size": "auto",
         "controls_type": "dots",
         "transition_type": "fade_with_text",
-        "autoplay": true,
+        "autoplay": false,
         "cycle_speed": 6,
-        "background": "#f4f5f2",
+        "background": "#ffffff",
         "background_gradient": ""
       }
     },
@@ -81,84 +58,52 @@
           "type": "collection",
           "settings": {
             "collection": "kitchen",
-            "image": "shopify://shop_images/img.png",
+            "image": "shopify://shop_images/metalzy-tile-cuisine.jpg",
             "subheading": "",
-            "title": "Cuisine",
+            "title": "CUISINE",
             "url": "",
-            "heading_tag": "h4",
+            "heading_tag": "h3",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 25
+            "overlay_opacity": 15
           }
         },
         "c_lamps": {
           "type": "collection",
           "settings": {
             "collection": "lamps",
-            "image": "shopify://shop_images/img_e8ac11ed-5135-4a88-97ec-26d3bdae0c45.png",
+            "image": "shopify://shop_images/metalzy-tile-lampes.jpg",
             "subheading": "",
-            "title": "Lampes",
+            "title": "LAMPES",
             "url": "",
-            "heading_tag": "h4",
+            "heading_tag": "h3",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 25
-          }
-        },
-        "c_sports": {
-          "type": "collection",
-          "settings": {
-            "collection": "sports",
-            "image": "shopify://shop_images/img2_2f9d7a15-387a-47aa-bc14-e62d980fb2d0.png",
-            "subheading": "",
-            "title": "Sport",
-            "url": "",
-            "heading_tag": "h4",
-            "text_position": "place-self-end-start text-start",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 25
+            "overlay_opacity": 15
           }
         },
         "c_fashion": {
           "type": "collection",
           "settings": {
             "collection": "fashion",
-            "image": "shopify://shop_images/46514506-9b9a-4897-9e50-f3d2846ae6e9.png",
+            "image": "shopify://shop_images/metalzy-tile-mode.jpg",
             "subheading": "",
-            "title": "Mode",
+            "title": "MODE",
             "url": "",
-            "heading_tag": "h4",
+            "heading_tag": "h3",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 25
-          }
-        },
-        "c_shoes": {
-          "type": "collection",
-          "settings": {
-            "collection": "shoes",
-            "image": "shopify://shop_images/imf.png",
-            "subheading": "",
-            "title": "Chaussures",
-            "url": "",
-            "heading_tag": "h4",
-            "text_position": "place-self-end-start text-start",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 25
+            "overlay_opacity": 15
           }
         }
       },
       "block_order": [
         "c_kitchen",
         "c_lamps",
-        "c_sports",
-        "c_fashion",
-        "c_shoes"
+        "c_fashion"
       ],
       "settings": {
         "full_width": true,
@@ -167,10 +112,10 @@
         "collections_per_row": 3,
         "show_progress_bar": true,
         "subheading": "",
-        "title": "Nos univers",
+        "title": "",
         "content": "",
-        "link_url": "shopify://collections",
-        "link_text": "Toutes les collections",
+        "link_url": "",
+        "link_text": "",
         "background": "",
         "background_gradient": "",
         "text_color": "",
@@ -181,115 +126,6 @@
     "selection": {
       "type": "featured-collection",
       "settings": {
-        "collection": "kitchen",
-        "products": [],
-        "full_width": true,
-        "stack_products": false,
-        "show_progress_bar": true,
-        "products_count": 10,
-        "products_per_row_mobile": "2",
-        "products_per_row_desktop": 5,
-        "subheading": "À découvrir",
-        "title": "Nos coups de cœur du moment",
-        "content": "<p>Une sélection d'idées pratiques et malignes pour la maison et le quotidien.</p>",
-        "link_url": "shopify://collections/kitchen",
-        "link_text": "Voir la sélection",
-        "background": "",
-        "background_gradient": "",
-        "text_color": "",
-        "heading_color": "",
-        "heading_gradient": "",
-        "product_card_background": "",
-        "product_card_text_color": ""
-      }
-    },
-    "promo_tiles": {
-      "type": "media-grid",
-      "blocks": {
-        "t_budget": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/img_2.png",
-            "title": "Petits prix à moins de 30 €",
-            "heading_tag": "h4",
-            "link_url": "shopify://collections/under-30-euro",
-            "link_text": "Je découvre",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-end-start sm:text-start",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#ffffff",
-            "button_text_color": "#151515",
-            "overlay_color": "#000000",
-            "overlay_opacity": 25
-          }
-        },
-        "t_sport": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/deaf9091-599b-4da4-a079-e86a9f1ea503.png",
-            "title": "Bouger avec style",
-            "heading_tag": "h4",
-            "link_url": "shopify://collections/sports",
-            "link_text": "Voir le sport",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-end-start sm:text-start",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#ffffff",
-            "button_text_color": "#151515",
-            "overlay_color": "#000000",
-            "overlay_opacity": 25
-          }
-        },
-        "t_fashion": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/im5.png",
-            "title": "La mode de la saison",
-            "heading_tag": "h4",
-            "link_url": "shopify://collections/fashion",
-            "link_text": "Voir la mode",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-end-start sm:text-start",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#ffffff",
-            "button_text_color": "#151515",
-            "overlay_color": "#000000",
-            "overlay_opacity": 25
-          }
-        }
-      },
-      "block_order": [
-        "t_budget",
-        "t_sport",
-        "t_fashion"
-      ],
-      "settings": {
-        "full_width": true,
-        "reduce_width": false,
-        "desktop_row_height": 340,
-        "mobile_row_height": 200,
-        "background": "",
-        "background_gradient": ""
-      }
-    },
-    "lighting": {
-      "type": "featured-collection",
-      "settings": {
         "collection": "lamps",
         "products": [],
         "full_width": true,
@@ -298,78 +134,108 @@
         "products_count": 10,
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 5,
-        "subheading": "Lumière & décoration",
-        "title": "Créez l'ambiance parfaite",
-        "content": "<p>Lampes de table, lampadaires et luminaires au design moderne pour chaque pièce de la maison.</p>",
+        "subheading": "",
+        "title": "Faites de chaque moment un instant unique avec un cadeau original !",
+        "content": "",
         "link_url": "shopify://collections/lamps",
-        "link_text": "Voir toutes les lampes",
+        "link_text": "Voir toute la collection",
         "background": "",
         "background_gradient": "",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
-        "product_card_background": "",
+        "product_card_background": "#f2f2f2",
         "product_card_text_color": ""
       }
     },
-    "banner": {
-      "type": "image-with-text-overlay",
+    "promo_tiles": {
+      "type": "media-grid",
       "blocks": {
-        "b_sub": {
-          "type": "subheading",
+        "g_under30": {
+          "type": "image",
           "settings": {
-            "text": "Intérieur"
+            "image": "shopify://shop_images/img.png",
+            "title": "Petits prix à moins de 30 €",
+            "heading_tag": "h2",
+            "link_url": "shopify://collections/under-30-euro",
+            "link_text": "",
+            "mobile_text_position": "place-self-end-center text-center",
+            "desktop_column_span": 2,
+            "desktop_row_span": 2,
+            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "background": "#000000",
+            "background_gradient": "",
+            "text_color": "#ffffff",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 10
           }
         },
-        "b_title": {
-          "type": "heading",
+        "g_sport": {
+          "type": "image",
           "settings": {
-            "text": "Un intérieur chaleureux, sans effort",
-            "heading_tag": "h2"
+            "image": "shopify://shop_images/img1_86a9e943-fe4b-461f-8304-e199656d9485.png",
+            "title": "Sport & bien-être",
+            "heading_tag": "h2",
+            "link_url": "shopify://collections/sports",
+            "link_text": "",
+            "mobile_text_position": "place-self-end-center text-center",
+            "desktop_column_span": 2,
+            "desktop_row_span": 1,
+            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "background": "#000000",
+            "background_gradient": "",
+            "text_color": "#ffffff",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 10
           }
         },
-        "b_text": {
-          "type": "richtext",
+        "g_deco": {
+          "type": "image",
           "settings": {
-            "content": "<p>Des pièces choisies pour leur design et leur qualité, à associer facilement chez vous.</p>"
-          }
-        },
-        "b_btn": {
-          "type": "button",
-          "settings": {
-            "style": "fill",
-            "size": "lg",
-            "text": "Découvrir la boutique",
-            "url": "shopify://collections/all",
-            "background": "#ffffff",
-            "text_color": "#151515"
+            "image": "shopify://shop_images/img1_a3209af6-94dd-4542-be93-fa31a171618f.png",
+            "title": "Déco & luminaires",
+            "heading_tag": "h2",
+            "link_url": "shopify://collections/lamps",
+            "link_text": "",
+            "mobile_text_position": "place-self-end-center text-center",
+            "desktop_column_span": 2,
+            "desktop_row_span": 1,
+            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "background": "#000000",
+            "background_gradient": "",
+            "text_color": "#ffffff",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 10
           }
         }
       },
       "block_order": [
-        "b_sub",
-        "b_title",
-        "b_text",
-        "b_btn"
+        "g_under30",
+        "g_sport",
+        "g_deco"
       ],
       "settings": {
         "full_width": true,
-        "allow_transparent_header": false,
-        "enable_parallax": false,
-        "image_size": "md",
-        "image": "shopify://shop_images/img_1_55e35c55-f43b-40eb-abf1-fbe9233c787b.png",
-        "mobile_image": "shopify://shop_images/img_1_55e35c55-f43b-40eb-abf1-fbe9233c787b.png",
-        "mobile_text_position": "place-self-end-start text-start",
-        "desktop_text_position": "sm:place-self-center-start sm:text-start",
-        "text_color": "#ffffff",
-        "overlay_color": "#000000",
-        "overlay_opacity": 35
+        "reduce_width": false,
+        "desktop_row_height": 290,
+        "mobile_row_height": 150,
+        "background": "",
+        "background_gradient": ""
       }
     },
-    "sport": {
+    "bestsellers": {
       "type": "featured-collection",
       "settings": {
-        "collection": "sports",
+        "collection": "fashion",
         "products": [],
         "full_width": true,
         "stack_products": false,
@@ -377,18 +243,50 @@
         "products_count": 10,
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 5,
-        "subheading": "Sport & bien-être",
-        "title": "Restez actif, en toute simplicité",
+        "subheading": "",
+        "title": "Nos meilleures ventes du moment",
         "content": "",
-        "link_url": "shopify://collections/sports",
-        "link_text": "Voir la collection Sport",
+        "link_url": "shopify://collections/fashion",
+        "link_text": "Voir toute la collection",
         "background": "",
         "background_gradient": "",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
-        "product_card_background": "",
+        "product_card_background": "#f2f2f2",
         "product_card_text_color": ""
+      }
+    },
+    "banner": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "btn": {
+          "type": "button",
+          "settings": {
+            "style": "fill",
+            "size": "base",
+            "text": "NOUVEAUTÉS",
+            "url": "shopify://collections/all",
+            "background": "#4a6741",
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "btn"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/metalzy-new-d.jpg",
+        "mobile_image": "shopify://shop_images/metalzy-new-m.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
       }
     },
     "trust": {
@@ -397,7 +295,7 @@
         "i_ship": {
           "type": "item",
           "settings": {
-            "icon": "picto-truck",
+            "icon": "picto-box",
             "mobile_icon_width": 24,
             "icon_width": 32,
             "icon_background_type": "circle",
@@ -407,20 +305,7 @@
             "content": "<p>Livraison en France en 4 à 9 jours ouvrables, avec numéro de suivi.</p>"
           }
         },
-        "i_return": {
-          "type": "item",
-          "settings": {
-            "icon": "picto-return",
-            "mobile_icon_width": 24,
-            "icon_width": 32,
-            "icon_background_type": "circle",
-            "icon_background": "",
-            "icon_color": "#4a6741",
-            "title": "Retours sous 60 jours",
-            "content": "<p>Un article ne vous convient pas ? Vous avez 60 jours pour nous le retourner.</p>"
-          }
-        },
-        "i_service": {
+        "i_support": {
           "type": "item",
           "settings": {
             "icon": "picto-customer-support",
@@ -430,10 +315,10 @@
             "icon_background": "",
             "icon_color": "#4a6741",
             "title": "Service client",
-            "content": "<p>Notre équipe vous répond en général sous 12 heures, 7 jours sur 7.</p>"
+            "content": "<p>Nous vous répondons en moyenne sous 12 heures.</p>"
           }
         },
-        "i_pay": {
+        "i_lock": {
           "type": "item",
           "settings": {
             "icon": "picto-lock",
@@ -443,93 +328,48 @@
             "icon_background": "",
             "icon_color": "#4a6741",
             "title": "Paiement sécurisé",
-            "content": "<p>Vos données de paiement sont chiffrées et protégées.</p>"
+            "content": "<p>Vos paiements sont chiffrés et 100 % sécurisés.</p>"
           }
         }
       },
       "block_order": [
         "i_ship",
-        "i_return",
-        "i_service",
-        "i_pay"
+        "i_support",
+        "i_lock"
       ],
       "settings": {
         "full_width": true,
         "stack_on_mobile": false,
         "title": "",
-        "heading_tag": "h6",
+        "heading_tag": "h5",
         "text_alignment": "center",
         "icon_spacing": "small",
-        "background": "#f4f5f2",
+        "background": "",
         "background_gradient": "",
         "text_color": ""
       }
     },
     "faq": {
       "type": "faq",
-      "blocks": {
-        "q1": {
-          "type": "item",
-          "settings": {
-            "title": "Quels sont les délais de livraison ?",
-            "content": "<p>Les commandes sont préparées sous 1 à 2 jours ouvrables, puis livrées en 3 à 7 jours ouvrables. Comptez 4 à 9 jours ouvrables au total.</p>"
-          }
-        },
-        "q2": {
-          "type": "item",
-          "settings": {
-            "title": "Comment suivre ma commande ?",
-            "content": "<p>Dès l'expédition, vous recevez un e-mail avec votre numéro de suivi. Vous pouvez aussi utiliser notre page <a href=\"/apps/parcelpanel\">Suivre ma commande</a>.</p>"
-          }
-        },
-        "q3": {
-          "type": "item",
-          "settings": {
-            "title": "Quelle est votre politique de retour ?",
-            "content": "<p>Vous disposez de 60 jours à compter de la réception pour nous retourner un article inutilisé, dans son emballage d'origine. Contactez-nous à <a href=\"mailto:info@metalzy.com\">info@metalzy.com</a> en indiquant votre numéro de commande. Les frais de retour sont à votre charge.</p>"
-          }
-        },
-        "q4": {
-          "type": "item",
-          "settings": {
-            "title": "Dans quel délai suis-je remboursé ?",
-            "content": "<p>Le remboursement est effectué sous 7 jours ouvrables après réception et vérification de l'article.</p>"
-          }
-        },
-        "q5": {
-          "type": "item",
-          "settings": {
-            "title": "Comment contacter le service client ?",
-            "content": "<p>Par e-mail à <a href=\"mailto:info@metalzy.com\">info@metalzy.com</a> ou via notre <a href=\"/pages/contact\">formulaire de contact</a>. Nous répondons en général sous 12 heures.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q4",
-        "q5"
-      ],
       "settings": {
         "full_width": true,
-        "subheading": "Besoin d'aide ?",
+        "subheading": "",
         "title": "Une question ?",
-        "content": "<p>Retrouvez ci-dessous les réponses aux questions les plus fréquentes. Notre équipe reste disponible pour toute autre demande.</p>",
+        "content": "<p>Consultez notre <a href=\"/pages/foire-aux-questions-faq\">page FAQ</a> ou contactez notre service client : nous vous répondons avec plaisir.</p>",
         "team_avatar_width": 160,
         "support_hours": "Lundi au vendredi : 8h – 17h · Samedi et dimanche : 9h – 16h",
         "answer_time": "Délai de réponse moyen : 12 heures",
-        "button_text": "Toutes les questions",
-        "button_url": "shopify://pages/foire-aux-questions-faq",
+        "button_text": "",
+        "button_url": "",
         "text_position": "start",
         "background": "",
-        "background_gradient": "",
+        "background_gradient": "linear-gradient(360deg, rgba(241, 241, 241, 1) 92%, rgba(255, 255, 255, 1) 100%)",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
         "button_background": "",
         "button_text_color": "",
-        "accordion_background": "#f4f5f2",
+        "accordion_background": "",
         "accordion_text_color": ""
       }
     }
@@ -539,9 +379,8 @@
     "categories",
     "selection",
     "promo_tiles",
-    "lighting",
+    "bestsellers",
     "banner",
-    "sport",
     "trust",
     "faq"
   ]

@@ -93,9 +93,9 @@
           "type": "newsletter",
           "settings": {
             "image_width": 150,
-            "heading_size": "h4",
-            "title": "Restez informé de nos nouveautés et offres",
-            "content": "<p>Inscrivez-vous à notre newsletter pour découvrir en avant-première nos nouveaux produits, nos idées déco et nos offres du moment. Désinscription possible à tout moment.</p>"
+            "heading_size": "h3",
+            "title": "Restez informé des dernières tendances et offres ?",
+            "content": "<p>Inscrivez-vous et recevez nos nouveautés et nos offres du moment directement dans votre boîte mail.</p>"
           }
         },
         "links": {
@@ -106,26 +106,17 @@
             "menu_title": "Informations"
           }
         },
-        "links_main": {
-          "type": "links",
-          "settings": {
-            "menu": "menu-principal-nouveau-theme",
-            "show_menu_title": false,
-            "menu_title": "Boutique"
-          }
-        },
         "text": {
           "type": "text",
           "settings": {
-            "title": "Service client",
-            "content": "<p>Une question sur un produit ou une commande ? Notre équipe vous répond en général sous 12 heures.</p><p><strong>Lundi au vendredi :</strong> 8h00 – 17h00<br/><strong>Samedi et dimanche :</strong> 9h00 – 16h00</p><p><a href=\"mailto:info@metalzy.com\">info@metalzy.com</a><br/>Metalzy – 2 Imp. Michelon, 69310 Oullins-Pierre-Bénite, France</p>",
+            "title": "Contact",
+            "content": "<p>Une question sur un produit ou une commande ? Notre service client vous répond en moyenne sous 12 heures.</p><p><strong>Lundi au vendredi :</strong> 8h00 – 17h00<br/><strong>Samedi et dimanche :</strong> 9h00 – 16h00</p><p>E-mail : <a href=\"mailto:info@metalzy.com\">info@metalzy.com</a><br/>Adresse : 2 Imp. Michelon, 69310 Oullins-Pierre-Bénite, France</p><p>Metalzy</p>",
             "enable_follow_on_shop": false
           }
         }
       },
       "block_order": [
         "newsletter",
-        "links_main",
         "links",
         "text"
       ],
