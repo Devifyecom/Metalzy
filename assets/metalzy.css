@@ -142,6 +142,5 @@
 /* Prevent horizontal overflow on small screens caused by long French titles */
 .product-info__title,
 .product-card__title {
-  overflow-wrap: anywhere;
-  hyphens: auto;
+  overflow-wrap: break-word;
 }
