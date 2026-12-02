@@ -191,12 +191,18 @@
               {%- endfor -%}
             </form>
 
-            {%- if section.settings.show_payment_icons and shop.enabled_payment_types.size > 0 -%}
+            {%- liquid
+              assign payment_types = shop.enabled_payment_types
+              if payment_types.size == 0 and settings.payment_icons_fallback != blank
+                assign payment_types = settings.payment_icons_fallback | remove: ' ' | split: ','
+              endif
+            -%}
+            {%- if section.settings.show_payment_icons and payment_types.size > 0 -%}
               <div class="v-stack gap-4">
                 <span class="text-xs text-subdued text-center">{{ 'cart.general.we_accept' | t }}</span>
 
                 <ul class="h-stack gap-2 wrap justify-center">
-                  {%- for type in shop.enabled_payment_types -%}
+                  {%- for type in payment_types -%}
                     <li class="contents">{{ type | payment_type_svg_tag }}</li>
                   {%- endfor -%}
                 </ul>

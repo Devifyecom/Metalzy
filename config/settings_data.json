@@ -87,7 +87,8 @@
     "text_font_size_mobile": 14,
     "product_rating_mode": "rating",
     "cart_empty_button_link": "/collections/all",
-    "social_instagram": "https://www.instagram.com/metalzy.store/"
+    "social_instagram": "https://www.instagram.com/metalzy.store/",
+    "payment_icons_fallback": "visa, master, american_express, apple_pay"
   },
   "presets": {
     "Impact": {

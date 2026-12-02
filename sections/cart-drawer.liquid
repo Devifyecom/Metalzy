@@ -189,11 +189,17 @@
           {%- render 'button', type: 'submit', content: checkout_label, icon: 'picto-lock', name: 'checkout', size: 'xl' -%}
         {%- endif -%}
       </form>
-      {%- if shop.enabled_payment_types.size > 0 -%}
+      {%- liquid
+        assign payment_types = shop.enabled_payment_types
+        if payment_types.size == 0 and settings.payment_icons_fallback != blank
+          assign payment_types = settings.payment_icons_fallback | remove: ' ' | split: ','
+        endif
+      -%}
+      {%- if payment_types.size > 0 -%}
         <div class="cart-drawer__payment v-stack gap-2 text-center">
           <p class="text-subdued text-sm">{{ 'cart.general.secure_payment' | t }}</p>
           <ul class="payment-icons h-stack gap-1 justify-center flex-wrap" role="list">
-            {%- for type in shop.enabled_payment_types -%}
+            {%- for type in payment_types -%}
               <li>{{ type | payment_type_svg_tag: class: 'icon--full-color' }}</li>
             {%- endfor -%}
           </ul>

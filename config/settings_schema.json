@@ -819,6 +819,16 @@
         "info": "Indicate the value in your store main currency.",
         "default": "50",
         "visible_if": "{{ settings.cart_show_free_shipping_threshold }}"
+      },
+      {
+        "type": "header",
+        "content": "Payment icons"
+      },
+      {
+        "type": "text",
+        "id": "payment_icons_fallback",
+        "label": "Payment icons to show",
+        "info": "Comma-separated payment types (e.g. visa, master, american_express, apple_pay). Used when your payment provider does not report its methods to Shopify. Leave empty to show the methods Shopify detects."
       }
     ]
   },

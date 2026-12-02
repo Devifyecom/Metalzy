@@ -119,7 +119,13 @@ Supported variables
     </script>
 
   {%- when 'payment_icons' -%}
-    {%- if shop.enabled_payment_types.size > 0 -%}
+    {%- liquid
+      assign payment_types = shop.enabled_payment_types
+      if payment_types.size == 0 and settings.payment_icons_fallback != blank
+        assign payment_types = settings.payment_icons_fallback | remove: ' ' | split: ','
+      endif
+    -%}
+    {%- if payment_types.size > 0 -%}
       <div class="payment-box">
         {%- if block.settings.title != blank -%}
           <p class="payment-box__title">
@@ -129,7 +135,7 @@ Supported variables
         {%- endif -%}
 
         <ul class="payment-box__list" role="list">
-          {%- for type in shop.enabled_payment_types -%}
+          {%- for type in payment_types -%}
             <li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>
           {%- endfor -%}
         </ul>
