@@ -100,7 +100,7 @@
         "links_main": {
           "type": "links",
           "settings": {
-            "menu": "main-menu",
+            "menu": "menu-principal-nouveau-theme",
             "show_menu_title": false,
             "menu_title": "Boutique"
           }
