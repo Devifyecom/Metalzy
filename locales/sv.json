@@ -92,7 +92,8 @@
       "available_colors_count": {
         "one": "{{ count }} färg tillgänglig",
         "other": "{{ count }} färger tillgängliga"
-      }
+      },
+      "product_discount_badge_html": "Spara {{ savings }}"
     },
     "gallery": {
       "close": "Stäng bildgalleriet",
@@ -326,7 +327,8 @@
       "save_note": "Spara",
       "view_cart": "Visa varukorg",
       "checkout": "Kassa",
-      "we_accept": "Vi accepterar"
+      "we_accept": "Vi accepterar",
+      "secure_payment": "Säker betalning"
     },
     "order": {
       "product": "Produkt",

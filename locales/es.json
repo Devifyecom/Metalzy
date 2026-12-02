@@ -87,12 +87,13 @@
       "view_in_space": "Ver en tu espacio",
       "taxes_included": "Impuestos incluidos.",
       "taxes_excluded": "Impuestos excluidos.",
-      "shipping_policy_html": "Los <a href=\"{{ link }}\" class=\"link\">gastos de envío<\/a> se calculan al finalizar la compra",
+      "shipping_policy_html": "Los <a href=\"{{ link }}\" class=\"link\">gastos de envío</a> se calculan al finalizar la compra",
       "size_chart": "Guía de tallas",
       "available_colors_count": {
         "one": "{{ count }} color disponible",
         "other": "{{ count }} colores disponibles"
-      }
+      },
+      "product_discount_badge_html": "Ahorra {{ savings }}"
     },
     "gallery": {
       "close": "Cerrar galería",
@@ -326,7 +327,8 @@
       "save_note": "Guardar",
       "view_cart": "Ver cesta",
       "checkout": "Finalizar compra",
-      "we_accept": "Aceptamos"
+      "we_accept": "Aceptamos",
+      "secure_payment": "Pago seguro"
     },
     "order": {
       "product": "Producto",

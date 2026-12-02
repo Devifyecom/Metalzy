@@ -87,12 +87,13 @@
       "view_in_space": "Veja em seu ambiente",
       "taxes_included": "Tributo incluído.",
       "taxes_excluded": "Tributo excluído.",
-      "shipping_policy_html": "<a href=\"{{ link }}\" class=\"link\">Frete<\/a> calculado no checkout",
+      "shipping_policy_html": "<a href=\"{{ link }}\" class=\"link\">Frete</a> calculado no checkout",
       "size_chart": "Guia de medidas",
       "available_colors_count": {
         "one": "{{ count }} cor disponível",
         "other": "{{ count }} cores disponíveis"
-      }
+      },
+      "product_discount_badge_html": "Economize {{ savings }}"
     },
     "gallery": {
       "close": "Fechar galeria",
@@ -326,7 +327,8 @@
       "save_note": "Salvar observações",
       "view_cart": "Ver carrinho",
       "checkout": "Checkout",
-      "we_accept": "Aceitamos"
+      "we_accept": "Aceitamos",
+      "secure_payment": "Pagamento seguro"
     },
     "order": {
       "product": "Produto",

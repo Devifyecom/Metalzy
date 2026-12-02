@@ -1,1 +1,86 @@
-{"type":"header","name":"Header group","sections":{"announcement-bar":{"type":"announcement-bar","blocks":{"message_GkAiJK":{"type":"message","settings":{"text":"BLACK FRIDAY MAAND","url":""}},"message_UW7AyD":{"type":"message","settings":{"text":"DAGDEALS TOT 23:59!","url":""}}},"block_order":["message_GkAiJK","message_UW7AyD"],"settings":{"enable_sticky":false,"navigation_mode":"scrolling","autoplay":false,"cycle_speed":6,"scrolling_speed":10,"text_size":"text-xs","background":"#ffc105","background_gradient":"","text_color":"#ffffff"}},"header":{"type":"header","settings":{"enable_sticky":false,"hide_on_scroll":false,"logo":"shopify:\/\/shop_images\/Logo_zarado.avif","logo_max_width":225,"logo_mobile_max_width":140,"menu":"main-menu","sidebar_menu":"","secondary_menu":"","menu_open_trigger":"click","opening_from":"bottom","layout":"logo_left_navigation_center","show_social_media":true,"show_locale_selector":false,"show_country_selector":false,"show_country_flag":false,"show_country_name":false,"transparent_header_text_color":"#151515","transparent_logo":"shopify:\/\/shop_images\/Logo_zarado.avif","reduce_padding":true,"background_opacity":100,"background_blur_radius":0}}},"order":["announcement-bar","header"]}
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "msg_shipping": {
+          "type": "message",
+          "settings": {
+            "text": "Livraison suivie partout en France",
+            "url": "shopify://policies/shipping-policy"
+          }
+        },
+        "msg_returns": {
+          "type": "message",
+          "settings": {
+            "text": "Retours acceptés sous 60 jours",
+            "url": "shopify://policies/refund-policy"
+          }
+        },
+        "msg_payment": {
+          "type": "message",
+          "settings": {
+            "text": "Paiement 100 % sécurisé",
+            "url": ""
+          }
+        },
+        "msg_service": {
+          "type": "message",
+          "settings": {
+            "text": "Service client à votre écoute 7 j/7",
+            "url": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "msg_shipping",
+        "msg_returns",
+        "msg_payment",
+        "msg_service"
+      ],
+      "settings": {
+        "enable_sticky": false,
+        "navigation_mode": "scrolling",
+        "autoplay": false,
+        "cycle_speed": 6,
+        "scrolling_speed": 12,
+        "text_size": "text-xs",
+        "background": "#4a6741",
+        "background_gradient": "",
+        "text_color": "#ffffff"
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "enable_sticky": true,
+        "hide_on_scroll": false,
+        "logo": "shopify://shop_images/metalzy_1200_x_250_px.png",
+        "logo_max_width": 170,
+        "logo_mobile_max_width": 120,
+        "menu": "main-menu",
+        "sidebar_menu": "",
+        "secondary_menu": "",
+        "menu_open_trigger": "hover",
+        "opening_from": "bottom",
+        "layout": "logo_left_navigation_center",
+        "show_social_media": true,
+        "show_locale_selector": false,
+        "show_country_selector": false,
+        "show_country_flag": false,
+        "show_country_name": false,
+        "transparent_header_text_color": "#151515",
+        "transparent_logo": "shopify://shop_images/metalzy_1200_x_250_px.png",
+        "reduce_padding": false,
+        "background_opacity": 100,
+        "background_blur_radius": 0
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

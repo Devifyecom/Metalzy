@@ -1,0 +1,138 @@
+{%- comment -%}
+----------------------------------------------------------------------------------------------------------------------
+PRODUCT TRUST BLOCKS
+----------------------------------------------------------------------------------------------------------------------
+
+Renders the conversion blocks of the product page that are not part of the original Impact theme. All content is
+editable in the theme editor. Delivery dates are computed in the browser so they stay correct even when the page
+is served from cache.
+
+********************************************
+Supported variables
+********************************************
+
+* block: the block object (type "trust_list", "delivery_estimate" or "payment_icons")
+{%- endcomment -%}
+
+{%- case block.type -%}
+  {%- when 'trust_list' -%}
+    {%- capture items -%}
+      {%- for i in (1..4) -%}
+        {%- assign text_key = 'text_' | append: i -%}
+        {%- assign icon_key = 'icon_' | append: i -%}
+        {%- assign item_text = block.settings[text_key] -%}
+
+        {%- if item_text != blank -%}
+          <li class="trust-list__item">
+            <span class="trust-list__icon">{%- render 'icon' with block.settings[icon_key], width: 20, height: 20 -%}</span>
+            <span>{{ item_text }}</span>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+
+    {%- if items != blank -%}
+      <ul class="trust-list {% if block.settings.style == 'pills' %}trust-list--pills{% endif %}" role="list">
+        {{- items -}}
+      </ul>
+    {%- endif -%}
+
+  {%- when 'delivery_estimate' -%}
+    <div class="delivery-box">
+      <span class="delivery-box__icon">{%- render 'icon' with 'picto-truck', width: 24, height: 24 -%}</span>
+
+      <div class="delivery-box__content">
+        {%- if block.settings.title != blank -%}
+          <p class="delivery-box__title">{{ block.settings.title | escape }}</p>
+        {%- endif -%}
+
+        <p class="delivery-box__text">
+          <delivery-estimate
+            min-days="{{ block.settings.min_days }}"
+            max-days="{{ block.settings.max_days }}"
+            cutoff-hour="{{ block.settings.cutoff_hour }}"
+            {% if block.settings.skip_saturday %}skip-saturday{% endif %}
+            locale="{{ request.locale.iso_code }}"
+            pattern="{{ block.settings.estimate_text | escape }}"
+          >
+            {{- block.settings.fallback_text | escape -}}
+          </delivery-estimate>
+        </p>
+
+        {%- if block.settings.subtext != blank -%}
+          <p class="delivery-box__subtext">{{ block.settings.subtext }}</p>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <script>
+      if (!window.customElements.get('delivery-estimate')) {
+        window.customElements.define('delivery-estimate', class extends HTMLElement {
+          connectedCallback() {
+            // {min} and {max} in the pattern are replaced by the formatted dates
+            const pattern = (this.getAttribute('pattern') || '').trim();
+
+            if (!pattern) {
+              return;
+            }
+
+            const minDays = parseInt(this.getAttribute('min-days'), 10) || 0;
+            const maxDays = parseInt(this.getAttribute('max-days'), 10) || minDays;
+            const cutoffHour = parseInt(this.getAttribute('cutoff-hour'), 10);
+            const skipSaturday = this.hasAttribute('skip-saturday');
+            const locale = this.getAttribute('locale') || document.documentElement.lang || 'fr';
+
+            // Orders placed after the cut-off hour (Paris time) are processed the next day
+            const parisHour = parseInt(new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23'}).format(new Date()), 10);
+            const start = new Date();
+            start.setHours(12, 0, 0, 0);
+
+            if (!isNaN(cutoffHour) && parisHour >= cutoffHour) {
+              start.setDate(start.getDate() + 1);
+            }
+
+            const addBusinessDays = (date, days) => {
+              const result = new Date(date);
+              let added = 0;
+
+              while (added < days) {
+                result.setDate(result.getDate() + 1);
+                const day = result.getDay();
+
+                if (day !== 0 && !(skipSaturday && day === 6)) {
+                  added++;
+                }
+              }
+
+              return result;
+            };
+
+            const formatter = new Intl.DateTimeFormat(locale, {weekday: 'short', day: 'numeric', month: 'short'});
+            const min = formatter.format(addBusinessDays(start, minDays));
+            const max = formatter.format(addBusinessDays(start, maxDays));
+
+            const escape = (value) => value.replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+            this.innerHTML = escape(pattern).replace('{min}', `<strong>${escape(min)}</strong>`).replace('{max}', `<strong>${escape(max)}</strong>`);
+          }
+        });
+      }
+    </script>
+
+  {%- when 'payment_icons' -%}
+    {%- if shop.enabled_payment_types.size > 0 -%}
+      <div class="payment-box">
+        {%- if block.settings.title != blank -%}
+          <p class="payment-box__title">
+            {%- render 'icon' with 'picto-lock', width: 16, height: 16 -%}
+            <span>{{ block.settings.title | escape }}</span>
+          </p>
+        {%- endif -%}
+
+        <ul class="payment-box__list" role="list">
+          {%- for type in shop.enabled_payment_types -%}
+            <li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>
+          {%- endfor -%}
+        </ul>
+      </div>
+    {%- endif -%}
+{%- endcase -%}

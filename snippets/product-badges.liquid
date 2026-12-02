@@ -67,7 +67,7 @@ Supported variables
               <on-sale-badge class="badge badge--on-sale">
                 {%- liquid
                   if context == 'product'
-                    echo 'Black Friday -' | append: savings
+                    echo 'product.general.product_discount_badge_html' | t: savings: savings
                   elsif context == 'card'
                     if product.compare_at_price_varies or variant.compare_at_price == blank
                       echo 'product.general.on_sale_badge' | t
@@ -89,8 +89,8 @@ Supported variables
     <style>
       .badge--on-sale.badge--on-sale { }
       .product-info__badge-list .badge--on-sale {
-        background: #2b2f38;
-        color: #ffffff;
+        background: rgb(var(--on-sale-badge-background));
+        color: rgb(var(--on-sale-badge-text));
         font-size: 14px;
         font-weight: 600;
         line-height: 1.2;

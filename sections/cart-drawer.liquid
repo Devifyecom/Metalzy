@@ -189,17 +189,16 @@
           {%- render 'button', type: 'submit', content: checkout_label, icon: 'picto-lock', name: 'checkout', size: 'xl' -%}
         {%- endif -%}
       </form>
-      <div class="v-stack gap-2" style="text-align:center;">
-        <p class="text-subdued text-sm">Betaal veilig op jouw manier.</p>
-        <ul class="payment-icons h-stack gap-1 justify-center flex-wrap" role="list" style="list-style:none;margin:0;padding:0;">
-          <li>{{ 'ideal' | payment_type_svg_tag: class: 'icon--full-color' }}</li>
-          {%- for type in shop.enabled_payment_types -%}
-            {%- unless type == 'ideal' -%}
+      {%- if shop.enabled_payment_types.size > 0 -%}
+        <div class="cart-drawer__payment v-stack gap-2 text-center">
+          <p class="text-subdued text-sm">{{ 'cart.general.secure_payment' | t }}</p>
+          <ul class="payment-icons h-stack gap-1 justify-center flex-wrap" role="list">
+            {%- for type in shop.enabled_payment_types -%}
               <li>{{ type | payment_type_svg_tag: class: 'icon--full-color' }}</li>
-            {%- endunless -%}
-          {%- endfor -%}
-        </ul>
-      </div>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
     </div>
   {%- endif -%}
 </cart-drawer>

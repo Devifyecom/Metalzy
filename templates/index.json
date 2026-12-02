@@ -1,447 +1,155 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "slideshow_VAbccy": {
+    "hero": {
       "type": "slideshow",
       "blocks": {
-        "image_nbwrVk": {
+        "slide_living": {
           "type": "image",
           "settings": {
-            "content_max_width": 780,
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "subheading": "",
-            "title": "",
-            "heading_tag": "h3",
-            "button_text": "",
-            "button_link": "shopify://collections/blackfridaydeals",
+            "image": "shopify://shop_images/img1_a1cd07d9-0a4f-4ec2-97b8-38966ec2c755.png",
+            "mobile_image": "shopify://shop_images/img1_a1cd07d9-0a4f-4ec2-97b8-38966ec2c755.png",
+            "content_max_width": 620,
+            "mobile_text_position": "place-self-end-start text-start",
+            "desktop_text_position": "sm:place-self-center-start sm:text-start",
+            "subheading": "Nouvelle collection",
+            "title": "Une maison qui vous ressemble",
+            "heading_tag": "h1",
+            "button_text": "Découvrir nos lampes",
+            "button_link": "shopify://collections/lamps",
             "text_color": "#ffffff",
-            "button_background": "#ffffff",
-            "button_text_color": "#000000",
+            "button_background": "#4a6741",
+            "button_text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 0,
+            "overlay_opacity": 35,
+            "background": "",
+            "background_gradient": ""
+          }
+        },
+        "slide_kitchen": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/img5_174997a5-d006-46a3-abae-74a9dd89538e.png",
+            "mobile_image": "shopify://shop_images/img5_174997a5-d006-46a3-abae-74a9dd89538e.png",
+            "content_max_width": 620,
+            "mobile_text_position": "place-self-end-start text-start",
+            "desktop_text_position": "sm:place-self-center-start sm:text-start",
+            "subheading": "Cuisine",
+            "title": "Le plaisir de cuisiner, au quotidien",
+            "heading_tag": "h2",
+            "button_text": "Voir la collection Cuisine",
+            "button_link": "shopify://collections/kitchen",
+            "text_color": "#ffffff",
+            "button_background": "#4a6741",
+            "button_text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 35,
             "background": "",
             "background_gradient": ""
           }
         }
       },
       "block_order": [
-        "image_nbwrVk"
+        "slide_living",
+        "slide_kitchen"
       ],
       "settings": {
-        "full_width": false,
-        "allow_transparent_header": true,
+        "full_width": true,
+        "allow_transparent_header": false,
         "show_initial_transition": false,
-        "image_size": "auto",
+        "image_size": "lg",
         "controls_type": "dots",
         "transition_type": "fade_with_text",
-        "autoplay": false,
-        "cycle_speed": 6,
-        "background": "#ffffff",
-        "background_gradient": ""
-      }
-    },
-    "media_grid_yN8hUG": {
-      "type": "media-grid",
-      "blocks": {
-        "image_3i9bgQ": {
-          "type": "image",
-          "settings": {
-            "title": "",
-            "heading_tag": "h6",
-            "link_url": "shopify://collections/gadgets",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 2,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#0f99f5",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "image_mzjHad": {
-          "type": "image",
-          "settings": {
-            "title": "",
-            "heading_tag": "h4",
-            "link_url": "shopify://collections/blackfridaydeals",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "image_3pJ9dh": {
-          "type": "image",
-          "settings": {
-            "title": "",
-            "heading_tag": "h4",
-            "link_url": "shopify://collections/sport",
-            "link_text": "",
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_column_span": 2,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        }
-      },
-      "block_order": [
-        "image_3i9bgQ",
-        "image_mzjHad",
-        "image_3pJ9dh"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "reduce_width": true,
-        "desktop_row_height": 300,
-        "mobile_row_height": 150,
-        "background": "",
-        "background_gradient": ""
-      }
-    },
-    "0abc498d-5da9-498c-8a14-c08279278d01": {
-      "type": "rich-text",
-      "blocks": {
-        "template--20214482239837__0abc498d-5da9-498c-8a14-c08279278d01-richtext-1": {
-          "type": "richtext",
-          "settings": {
-            "content": "<p>Met liefde en plezier inspireren wij je over de meest trendy en innovatieve producten die je niet wilt missen. Veel plezier met shoppen!</p>"
-          }
-        },
-        "button_bxktc8": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "style": "outline",
-            "size": "lg",
-            "text": "Alle producten",
-            "url": "shopify://collections/alle-producten",
-            "background": "#ffffff",
-            "text_color": "#0f99f5"
-          }
-        }
-      },
-      "block_order": [
-        "template--20214482239837__0abc498d-5da9-498c-8a14-c08279278d01-richtext-1",
-        "button_bxktc8"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "content_width": "small",
-        "text_position": "center",
-        "background": "",
-        "background_gradient": "",
-        "text_color": ""
-      }
-    },
-    "image_with_text_overlay_eG6RYm": {
-      "type": "image-with-text-overlay",
-      "blocks": {
-        "button_reUWDW": {
-          "type": "button",
-          "settings": {
-            "style": "fill",
-            "size": "base",
-            "text": "Shop hier",
-            "url": "shopify://collections/oktoberfest",
-            "background": "#fff218",
-            "text_color": "#8c6046"
-          }
-        }
-      },
-      "block_order": [
-        "button_reUWDW"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "allow_transparent_header": false,
-        "enable_parallax": false,
-        "image_size": "auto",
-        "mobile_text_position": "place-self-end-center text-center",
-        "desktop_text_position": "sm:place-self-end-center sm:text-center",
-        "text_color": "#ffffff",
-        "overlay_color": "#000000",
-        "overlay_opacity": 0
-      }
-    },
-    "image_with_text_overlay_aTV3yG": {
-      "type": "image-with-text-overlay",
-      "blocks": {
-        "button_FPHq8N": {
-          "type": "button",
-          "settings": {
-            "style": "fill",
-            "size": "lg",
-            "text": "Klik hier",
-            "url": "shopify://collections/dierendag-bestsellers",
-            "background": "#8c6046",
-            "text_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "button_FPHq8N"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "allow_transparent_header": false,
-        "enable_parallax": false,
-        "image_size": "auto",
-        "mobile_text_position": "place-self-center text-center",
-        "desktop_text_position": "sm:place-self-center sm:text-center",
-        "text_color": "#ffffff",
-        "overlay_color": "#000000",
-        "overlay_opacity": 0
-      }
-    },
-    "slideshow": {
-      "type": "slideshow",
-      "blocks": {
-        "slide-1": {
-          "type": "image",
-          "settings": {
-            "content_max_width": 400,
-            "mobile_text_position": "place-self-end-center text-center",
-            "desktop_text_position": "sm:place-self-end-center sm:text-center",
-            "subheading": "",
-            "title": "",
-            "heading_tag": "h3",
-            "button_text": "",
-            "button_link": "shopify://collections/alle-producten",
-            "text_color": "#ffffff",
-            "button_background": "#ffffff",
-            "button_text_color": "#0f99f5",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0,
-            "background": "",
-            "background_gradient": ""
-          }
-        },
-        "image_fWgzXi": {
-          "type": "image",
-          "settings": {
-            "content_max_width": 780,
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "subheading": "Tell your story",
-            "title": "Slide title",
-            "heading_tag": "h0",
-            "button_text": "",
-            "button_link": "shopify://collections/dierendag-bestsellers",
-            "text_color": "#ffffff",
-            "button_background": "#ffffff",
-            "button_text_color": "#000000",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30,
-            "background": "",
-            "background_gradient": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide-1",
-        "image_fWgzXi"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": false,
-        "allow_transparent_header": false,
-        "show_initial_transition": true,
-        "image_size": "md",
-        "controls_type": "none",
-        "transition_type": "fade",
         "autoplay": true,
         "cycle_speed": 6,
-        "background": "#ffffff",
-        "background_gradient": "radial-gradient(rgba(15, 153, 245, 1), rgba(255, 255, 255, 1) 90%, rgba(255, 255, 255, 1) 91%)"
+        "background": "#f4f5f2",
+        "background_gradient": ""
       }
     },
-    "collection-list": {
+    "categories": {
       "type": "collection-list",
       "blocks": {
-        "8c1720de-1844-42de-ab0c-681d9378bc76": {
+        "c_kitchen": {
           "type": "collection",
           "settings": {
-            "collection": "sport",
+            "collection": "kitchen",
+            "image": "shopify://shop_images/img.png",
             "subheading": "",
-            "title": "SPORT",
-            "url": "shopify://collections/sport",
-            "heading_tag": "h3",
+            "title": "Cuisine",
+            "url": "",
+            "heading_tag": "h4",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 10
+            "overlay_opacity": 25
           }
         },
-        "98678821-849b-4cd0-8395-019eb27073f9": {
+        "c_lamps": {
           "type": "collection",
           "settings": {
-            "collection": "gadgets",
+            "collection": "lamps",
+            "image": "shopify://shop_images/img_e8ac11ed-5135-4a88-97ec-26d3bdae0c45.png",
             "subheading": "",
-            "title": "GADGETS",
-            "url": "shopify://collections/gadgets",
-            "heading_tag": "h3",
+            "title": "Lampes",
+            "url": "",
+            "heading_tag": "h4",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 15
+            "overlay_opacity": 25
           }
         },
-        "collection-1": {
+        "c_sports": {
           "type": "collection",
           "settings": {
-            "collection": "sieraden",
+            "collection": "sports",
+            "image": "shopify://shop_images/img2_2f9d7a15-387a-47aa-bc14-e62d980fb2d0.png",
             "subheading": "",
-            "title": "SIERADEN",
-            "url": "shopify://collections/sieraden",
-            "heading_tag": "h3",
+            "title": "Sport",
+            "url": "",
+            "heading_tag": "h4",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 15
+            "overlay_opacity": 25
           }
         },
-        "collection-3": {
+        "c_fashion": {
           "type": "collection",
           "settings": {
-            "collection": "kids-1",
+            "collection": "fashion",
+            "image": "shopify://shop_images/46514506-9b9a-4897-9e50-f3d2846ae6e9.png",
             "subheading": "",
-            "title": "KIDS",
-            "url": "shopify://collections/kids-1",
-            "heading_tag": "h3",
+            "title": "Mode",
+            "url": "",
+            "heading_tag": "h4",
             "text_position": "place-self-end-start text-start",
             "text_color": "#ffffff",
             "overlay_color": "#000000",
-            "overlay_opacity": 15
+            "overlay_opacity": 25
+          }
+        },
+        "c_shoes": {
+          "type": "collection",
+          "settings": {
+            "collection": "shoes",
+            "image": "shopify://shop_images/imf.png",
+            "subheading": "",
+            "title": "Chaussures",
+            "url": "",
+            "heading_tag": "h4",
+            "text_position": "place-self-end-start text-start",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
           }
         }
       },
       "block_order": [
-        "8c1720de-1844-42de-ab0c-681d9378bc76",
-        "98678821-849b-4cd0-8395-019eb27073f9",
-        "collection-1",
-        "collection-3"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "stack_collections": false,
-        "collections_per_row_mobile": "1",
-        "collections_per_row": 3,
-        "show_progress_bar": true,
-        "subheading": "",
-        "title": "Bekijk onze favoriete categorieën",
-        "content": "",
-        "link_url": "shopify://collections/alle-producten-1",
-        "link_text": "",
-        "background": "",
-        "background_gradient": "",
-        "text_color": "",
-        "heading_color": "",
-        "heading_gradient": ""
-      }
-    },
-    "collection_list_kh9wgV": {
-      "type": "collection-list",
-      "blocks": {
-        "collection_MDTXWA": {
-          "type": "collection",
-          "disabled": true,
-          "settings": {
-            "collection": "sport",
-            "subheading": "",
-            "title": "SPORT",
-            "url": "shopify://collections/sport",
-            "heading_tag": "h3",
-            "text_position": "place-self-end-start text-start",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 10
-          }
-        },
-        "collection_aNjwLa": {
-          "type": "collection",
-          "settings": {
-            "collection": "heren",
-            "subheading": "",
-            "title": "VOOR HEM",
-            "url": "shopify://collections/gadgets",
-            "heading_tag": "h3",
-            "text_position": "place-self-end-start text-start",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 15
-          }
-        },
-        "collection_fj9pcm": {
-          "type": "collection",
-          "settings": {
-            "collection": "vrouwen",
-            "subheading": "",
-            "title": "VOOR HAAR",
-            "url": "shopify://collections/sieraden",
-            "heading_tag": "h3",
-            "text_position": "place-self-end-start text-start",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 15
-          }
-        },
-        "collection_Cn6NNW": {
-          "type": "collection",
-          "settings": {
-            "collection": "kids-1",
-            "subheading": "",
-            "title": "KIDS",
-            "url": "shopify://collections/kids-1",
-            "heading_tag": "h3",
-            "text_position": "place-self-end-start text-start",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 15
-          }
-        }
-      },
-      "block_order": [
-        "collection_MDTXWA",
-        "collection_aNjwLa",
-        "collection_fj9pcm",
-        "collection_Cn6NNW"
+        "c_kitchen",
+        "c_lamps",
+        "c_sports",
+        "c_fashion",
+        "c_shoes"
       ],
       "settings": {
         "full_width": true,
@@ -450,10 +158,10 @@
         "collections_per_row": 3,
         "show_progress_bar": true,
         "subheading": "",
-        "title": "",
+        "title": "Nos univers",
         "content": "",
-        "link_url": "shopify://collections/alle-producten-1",
-        "link_text": "",
+        "link_url": "shopify://collections",
+        "link_text": "Toutes les collections",
         "background": "",
         "background_gradient": "",
         "text_color": "",
@@ -461,10 +169,10 @@
         "heading_gradient": ""
       }
     },
-    "featured-collection": {
+    "selection": {
       "type": "featured-collection",
       "settings": {
-        "collection": "moederdag",
+        "collection": "kitchen",
         "products": [],
         "full_width": true,
         "stack_products": false,
@@ -472,106 +180,108 @@
         "products_count": 10,
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 5,
-        "subheading": "",
-        "title": "Maak elk moment extra bijzonder met een uniek gebaar!",
-        "content": "",
-        "link_url": "shopify://collections/gepersonaliseerde-producten",
-        "link_text": "Zie hier alle gepersonaliseerde producten",
+        "subheading": "À découvrir",
+        "title": "Nos coups de cœur pour la cuisine",
+        "content": "<p>Des ustensiles et accessoires pensés pour rendre chaque recette plus simple et plus agréable.</p>",
+        "link_url": "shopify://collections/kitchen",
+        "link_text": "Voir toute la collection",
         "background": "",
         "background_gradient": "",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
-        "product_card_background": "#f2f2f2",
+        "product_card_background": "",
         "product_card_text_color": ""
       }
     },
-    "media_grid_yMVLVT": {
+    "promo_tiles": {
       "type": "media-grid",
       "blocks": {
-        "image_feAhxJ": {
+        "t_budget": {
           "type": "image",
           "settings": {
-            "title": "Cadeaus tot 30,-",
-            "heading_tag": "h2",
-            "link_url": "shopify://collections/cadeaus-tot-25",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-center text-center",
-            "desktop_column_span": 2,
-            "desktop_row_span": 2,
-            "desktop_text_position": "sm:place-self-end-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 10
-          }
-        },
-        "image_GBLeEV": {
-          "type": "image",
-          "settings": {
-            "title": "Cadeaus tot 50,-",
-            "heading_tag": "h2",
-            "link_url": "shopify://collections/cadeaus-tot-25-copy",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-center text-center",
+            "image": "shopify://shop_images/img_2.png",
+            "title": "Petits prix à moins de 30 €",
+            "heading_tag": "h4",
+            "link_url": "shopify://collections/under-30-euro",
+            "link_text": "Je découvre",
+            "mobile_text_position": "place-self-end-start text-start",
             "desktop_column_span": 2,
             "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "desktop_text_position": "sm:place-self-end-start sm:text-start",
             "background": "#000000",
             "background_gradient": "",
             "text_color": "#ffffff",
             "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#151515",
             "overlay_color": "#000000",
-            "overlay_opacity": 10
+            "overlay_opacity": 25
           }
         },
-        "image_TFPkdc": {
+        "t_sport": {
           "type": "image",
           "settings": {
-            "title": "Cadeaus tot 75,-",
-            "heading_tag": "h2",
-            "link_url": "shopify://collections/cadeaus-tot-50-copy",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-center text-center",
+            "image": "shopify://shop_images/deaf9091-599b-4da4-a079-e86a9f1ea503.png",
+            "title": "Bouger avec style",
+            "heading_tag": "h4",
+            "link_url": "shopify://collections/sports",
+            "link_text": "Voir le sport",
+            "mobile_text_position": "place-self-end-start text-start",
             "desktop_column_span": 2,
             "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "desktop_text_position": "sm:place-self-end-start sm:text-start",
             "background": "#000000",
             "background_gradient": "",
             "text_color": "#ffffff",
             "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#151515",
             "overlay_color": "#000000",
-            "overlay_opacity": 10
+            "overlay_opacity": 25
+          }
+        },
+        "t_fashion": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/im5.png",
+            "title": "La mode de la saison",
+            "heading_tag": "h4",
+            "link_url": "shopify://collections/fashion",
+            "link_text": "Voir la mode",
+            "mobile_text_position": "place-self-end-start text-start",
+            "desktop_column_span": 2,
+            "desktop_row_span": 1,
+            "desktop_text_position": "sm:place-self-end-start sm:text-start",
+            "background": "#000000",
+            "background_gradient": "",
+            "text_color": "#ffffff",
+            "text_gradient": "",
+            "button_background": "#ffffff",
+            "button_text_color": "#151515",
+            "overlay_color": "#000000",
+            "overlay_opacity": 25
           }
         }
       },
       "block_order": [
-        "image_feAhxJ",
-        "image_GBLeEV",
-        "image_TFPkdc"
+        "t_budget",
+        "t_sport",
+        "t_fashion"
       ],
-      "name": "Media grid",
       "settings": {
         "full_width": true,
         "reduce_width": false,
-        "desktop_row_height": 290,
-        "mobile_row_height": 150,
+        "desktop_row_height": 340,
+        "mobile_row_height": 200,
         "background": "",
         "background_gradient": ""
       }
     },
-    "featured_collection_tY37wX": {
+    "lighting": {
       "type": "featured-collection",
       "settings": {
-        "collection": "gadgets",
+        "collection": "lamps",
         "products": [],
         "full_width": true,
         "stack_products": false,
@@ -579,299 +289,129 @@
         "products_count": 10,
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 5,
-        "subheading": "",
-        "title": "Meest verkochte dagdeals!",
-        "content": "",
-        "link_url": "",
-        "link_text": "",
+        "subheading": "Lumière & décoration",
+        "title": "Créez l'ambiance parfaite",
+        "content": "<p>Lampes de table, lampadaires et luminaires au design moderne pour chaque pièce de la maison.</p>",
+        "link_url": "shopify://collections/lamps",
+        "link_text": "Voir toutes les lampes",
         "background": "",
         "background_gradient": "",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
-        "product_card_background": "#f2f2f2",
+        "product_card_background": "",
         "product_card_text_color": ""
       }
     },
-    "image_with_text_overlay_aidbTN": {
+    "banner": {
       "type": "image-with-text-overlay",
       "blocks": {
-        "button_DtRfyd": {
+        "b_sub": {
+          "type": "subheading",
+          "settings": {
+            "text": "Intérieur"
+          }
+        },
+        "b_title": {
+          "type": "heading",
+          "settings": {
+            "text": "Un intérieur chaleureux, sans effort",
+            "heading_tag": "h2"
+          }
+        },
+        "b_text": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Des pièces choisies pour leur design et leur qualité, à associer facilement chez vous.</p>"
+          }
+        },
+        "b_btn": {
           "type": "button",
           "settings": {
             "style": "fill",
-            "size": "base",
-            "text": "NIEUW BINNEN",
-            "url": "shopify://collections/alle-producten",
-            "background": "#0f99f5",
-            "text_color": "#ffffff"
+            "size": "lg",
+            "text": "Découvrir la boutique",
+            "url": "shopify://collections/all",
+            "background": "#ffffff",
+            "text_color": "#151515"
           }
         }
       },
       "block_order": [
-        "button_DtRfyd"
+        "b_sub",
+        "b_title",
+        "b_text",
+        "b_btn"
       ],
       "settings": {
         "full_width": true,
         "allow_transparent_header": false,
         "enable_parallax": false,
-        "image_size": "auto",
-        "mobile_text_position": "place-self-center text-center",
-        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "image_size": "md",
+        "image": "shopify://shop_images/img_1_55e35c55-f43b-40eb-abf1-fbe9233c787b.png",
+        "mobile_image": "shopify://shop_images/img_1_55e35c55-f43b-40eb-abf1-fbe9233c787b.png",
+        "mobile_text_position": "place-self-end-start text-start",
+        "desktop_text_position": "sm:place-self-center-start sm:text-start",
         "text_color": "#ffffff",
         "overlay_color": "#000000",
-        "overlay_opacity": 0
+        "overlay_opacity": 35
       }
     },
-    "scrolling-text": {
-      "type": "scrolling-text",
-      "disabled": true,
+    "sport": {
+      "type": "featured-collection",
       "settings": {
+        "collection": "sports",
+        "products": [],
         "full_width": true,
-        "text": "- BUNDELWEKEN kortingen tot 60%  -",
-        "text_size": "small",
-        "text_style": "fill",
-        "scrolling_mode": "auto",
-        "scrolling_speed": 5,
-        "background": "#ffffff",
-        "background_gradient": "",
-        "text_color": "#0f99f5",
-        "text_gradient": ""
-      }
-    },
-    "press": {
-      "type": "press",
-      "blocks": {
-        "16644243327ba53d2a-0": {
-          "type": "quote",
-          "settings": {
-            "logo_width": 100,
-            "author": "",
-            "content": "Wij brengen de laatste trends helemaal GRATIS naar jouw voordeur! :)",
-            "show_rating": false,
-            "rating": 4
-          }
-        }
-      },
-      "block_order": [
-        "16644243327ba53d2a-0"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "content_size": "medium",
+        "stack_products": false,
+        "show_progress_bar": true,
+        "products_count": 10,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 5,
+        "subheading": "Sport & bien-être",
+        "title": "Restez actif, en toute simplicité",
+        "content": "",
+        "link_url": "shopify://collections/sports",
+        "link_text": "Voir la collection Sport",
         "background": "",
         "background_gradient": "",
         "text_color": "",
-        "heading_color": "#0f99f5",
+        "heading_color": "",
         "heading_gradient": "",
-        "logo_item_background": "",
-        "logo_item_border": ""
+        "product_card_background": "",
+        "product_card_text_color": ""
       }
     },
-    "media-grid": {
-      "type": "media-grid",
-      "blocks": {
-        "image_6bBT78": {
-          "type": "image",
-          "settings": {
-            "title": "Bubbelend de zomer in!",
-            "heading_tag": "h3",
-            "link_url": "shopify://products/bubbleblash",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 2,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 16
-          }
-        },
-        "item-1": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "title": "Nooit meer met een lege band langs de snelweg met de AirPump!",
-            "heading_tag": "h4",
-            "link_url": "shopify://products/airpomp-pro",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 2,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 50
-          }
-        },
-        "item-2": {
-          "type": "image",
-          "settings": {
-            "title": "Altijd schoon water",
-            "heading_tag": "h4",
-            "link_url": "shopify://products/whirlpool-tabletten",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 1,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "item-3": {
-          "type": "image",
-          "settings": {
-            "title": "Voor de viervoeters",
-            "heading_tag": "h4",
-            "link_url": "shopify://products/dogsplash",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 1,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 50
-          }
-        },
-        "29246d34-c6e0-4373-84f6-b15e57736a00": {
-          "type": "image",
-          "settings": {
-            "title": "De kleinste onder ons",
-            "heading_tag": "h4",
-            "link_url": "shopify://products/swimpal",
-            "link_text": "",
-            "mobile_text_position": "place-self-end-start text-start",
-            "desktop_column_span": 2,
-            "desktop_row_span": 1,
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "background": "#000000",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "text_gradient": "",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 50
-          }
-        }
-      },
-      "block_order": [
-        "image_6bBT78",
-        "item-1",
-        "item-2",
-        "item-3",
-        "29246d34-c6e0-4373-84f6-b15e57736a00"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "reduce_width": false,
-        "desktop_row_height": 290,
-        "mobile_row_height": 150,
-        "background": "",
-        "background_gradient": ""
-      }
-    },
-    "newsletter_M9fTme": {
-      "type": "newsletter",
-      "disabled": true,
-      "settings": {
-        "full_width": true,
-        "show_icon": false,
-        "title": "Maak kans op een cadeaubon van 50,- shoptegoed",
-        "content": "<p>Elke 1e van de maand maken we bekend wie heeft gewonnen.</p>",
-        "button_text": "Ik doe mee!",
-        "subtext": "Uw email wordt niet gebruikt voor marketingdoeleinde",
-        "background": "#f2f2f2",
-        "background_gradient": "linear-gradient(180deg, rgba(242, 242, 242, 1) 85%, rgba(255, 255, 255, 1) 100%, rgba(255, 255, 255, 1) 100%)",
-        "text_color": "",
-        "button_background": "",
-        "button_text_color": ""
-      }
-    },
-    "image-with-text-overlay": {
-      "type": "image-with-text-overlay",
-      "blocks": {
-        "1664424230c4756b0e-0": {
-          "type": "subheading",
-          "settings": {
-            "text": "Klantenservice"
-          }
-        },
-        "1664424230c4756b0e-1": {
-          "type": "heading",
-          "disabled": true,
-          "settings": {
-            "text": "Hi, mijn naam is Mila",
-            "heading_tag": "h1"
-          }
-        },
-        "1664424230c4756b0e-2": {
-          "type": "richtext",
-          "settings": {
-            "content": "<p>In deze webwinkel deel ik graag mijn liefde voor lifestyle en innovatie aan de rest van de wereld. Mocht je vragen hebben sta ik je graag te woord!</p>"
-          }
-        }
-      },
-      "block_order": [
-        "1664424230c4756b0e-0",
-        "1664424230c4756b0e-1",
-        "1664424230c4756b0e-2"
-      ],
-      "disabled": true,
-      "settings": {
-        "full_width": false,
-        "allow_transparent_header": false,
-        "enable_parallax": false,
-        "image_size": "sm",
-        "mobile_text_position": "place-self-center text-center",
-        "desktop_text_position": "sm:place-self-center sm:text-center",
-        "text_color": "#ffffff",
-        "overlay_color": "#000000",
-        "overlay_opacity": 50
-      }
-    },
-    "text_with_icons_a6AaC4": {
+    "trust": {
       "type": "text-with-icons",
       "blocks": {
-        "item_JUPkwx": {
+        "i_ship": {
           "type": "item",
           "settings": {
-            "icon": "picto-box",
+            "icon": "picto-truck",
             "mobile_icon_width": 24,
             "icon_width": 32,
             "icon_background_type": "circle",
             "icon_background": "",
-            "icon_color": "#0f99f5",
-            "title": "Gratis Verzending",
-            "content": "<p>Gratis verzending binnen Nederland en België. Retourneren kan tot 14 dagen na ontvangst.</p>"
+            "icon_color": "#4a6741",
+            "title": "Livraison suivie",
+            "content": "<p>Livraison en France en 4 à 9 jours ouvrables, avec numéro de suivi.</p>"
           }
         },
-        "item_pJRgRR": {
+        "i_return": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-return",
+            "mobile_icon_width": 24,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "",
+            "icon_color": "#4a6741",
+            "title": "Retours sous 60 jours",
+            "content": "<p>Un article ne vous convient pas ? Vous avez 60 jours pour nous le retourner.</p>"
+          }
+        },
+        "i_service": {
           "type": "item",
           "settings": {
             "icon": "picto-customer-support",
@@ -879,12 +419,12 @@
             "icon_width": 32,
             "icon_background_type": "circle",
             "icon_background": "",
-            "icon_color": "#0f99f5",
-            "title": "Klantenservice",
-            "content": "<p>Een vraag? Neem dan gerust contact op via info@zarado.nl of +31647017356</p>"
+            "icon_color": "#4a6741",
+            "title": "Service client",
+            "content": "<p>Notre équipe vous répond en général sous 12 heures, 7 jours sur 7.</p>"
           }
         },
-        "item_wHmYxc": {
+        "i_pay": {
           "type": "item",
           "settings": {
             "icon": "picto-lock",
@@ -892,104 +432,108 @@
             "icon_width": 32,
             "icon_background_type": "circle",
             "icon_background": "",
-            "icon_color": "#0f99f5",
-            "title": "Veilige betaling",
-            "content": "<p>Uw betalingsgegevens worden veilig verwerkt.</p>"
+            "icon_color": "#4a6741",
+            "title": "Paiement sécurisé",
+            "content": "<p>Vos données de paiement sont chiffrées et protégées.</p>"
           }
         }
       },
       "block_order": [
-        "item_JUPkwx",
-        "item_pJRgRR",
-        "item_wHmYxc"
+        "i_ship",
+        "i_return",
+        "i_service",
+        "i_pay"
       ],
       "settings": {
         "full_width": true,
         "stack_on_mobile": false,
         "title": "",
-        "heading_tag": "h5",
+        "heading_tag": "h6",
         "text_alignment": "center",
         "icon_spacing": "small",
-        "background": "#ffffff",
-        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1) 85%, rgba(255, 255, 255, 1) 100%)",
+        "background": "#f4f5f2",
+        "background_gradient": "",
         "text_color": ""
       }
     },
-    "faq_xeLtUc": {
+    "faq": {
       "type": "faq",
       "blocks": {
-        "item_FcYwNX": {
+        "q1": {
           "type": "item",
-          "disabled": true,
           "settings": {
-            "title": "Do you ship overseas?",
-            "content": "<p>Yes, we ship all over the world. Shipping costs will apply, and will be added at checkout. We run discounts and promotions all year, so stay tuned for exclusive deals.</p>"
+            "title": "Quels sont les délais de livraison ?",
+            "content": "<p>Les commandes sont préparées sous 1 à 2 jours ouvrables, puis livrées en 3 à 7 jours ouvrables. Comptez 4 à 9 jours ouvrables au total.</p>"
           }
         },
-        "item_JqeBq8": {
+        "q2": {
           "type": "item",
-          "disabled": true,
           "settings": {
-            "title": "How long will it take to get my orders?",
-            "content": "<p>It depends on where you are. Orders processed here will take 5-7 business days to arrive. Overseas deliveries can take anywhere from 7-16 days. Delivery details will be provided in your confirmation email.</p>"
+            "title": "Comment suivre ma commande ?",
+            "content": "<p>Dès l'expédition, vous recevez un e-mail avec votre numéro de suivi. Vous pouvez aussi utiliser notre page <a href=\"/apps/parcelpanel\">Suivre ma commande</a>.</p>"
           }
         },
-        "item_nX6QnC": {
+        "q3": {
           "type": "item",
-          "disabled": true,
           "settings": {
-            "title": "Any question?",
-            "content": "<p>You can contact us through our contact page! We will be happy to assist you.</p>"
+            "title": "Quelle est votre politique de retour ?",
+            "content": "<p>Vous disposez de 60 jours à compter de la réception pour nous retourner un article inutilisé, dans son emballage d'origine. Contactez-nous à <a href=\"mailto:info@metalzy.com\">info@metalzy.com</a> en indiquant votre numéro de commande. Les frais de retour sont à votre charge.</p>"
+          }
+        },
+        "q4": {
+          "type": "item",
+          "settings": {
+            "title": "Dans quel délai suis-je remboursé ?",
+            "content": "<p>Le remboursement est effectué sous 7 jours ouvrables après réception et vérification de l'article.</p>"
+          }
+        },
+        "q5": {
+          "type": "item",
+          "settings": {
+            "title": "Comment contacter le service client ?",
+            "content": "<p>Par e-mail à <a href=\"mailto:info@metalzy.com\">info@metalzy.com</a> ou via notre <a href=\"/pages/contact\">formulaire de contact</a>. Nous répondons en général sous 12 heures.</p>"
           }
         }
       },
       "block_order": [
-        "item_FcYwNX",
-        "item_JqeBq8",
-        "item_nX6QnC"
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
       ],
       "settings": {
         "full_width": true,
-        "subheading": "",
-        "title": "Heb je vragen?",
-        "content": "<p>Bekijk dan eens de <a href=\"/pages/veelgestelde\" title=\"Veelgestelde vragen\">meest gestelde vragen pagina</a>. Staat het antwoord er niet bij? Neem dan gerust contact op met onze klantenservice.</p>",
+        "subheading": "Besoin d'aide ?",
+        "title": "Une question ?",
+        "content": "<p>Retrouvez ci-dessous les réponses aux questions les plus fréquentes. Notre équipe reste disponible pour toute autre demande.</p>",
         "team_avatar_width": 160,
-        "support_hours": "Onze klantenservice is bereikbaar van maandag tot en met vrijdag van 08.00 uur tot 18.00 uur.",
-        "answer_time": "Gemiddelde antwoordtijd: 24 uur",
-        "button_text": "",
-        "button_url": "",
-        "text_position": "center",
+        "support_hours": "Lundi au vendredi : 8h – 17h · Samedi et dimanche : 9h – 16h",
+        "answer_time": "Délai de réponse moyen : 12 heures",
+        "button_text": "Toutes les questions",
+        "button_url": "shopify://pages/foire-aux-questions-faq",
+        "text_position": "start",
         "background": "",
-        "background_gradient": "linear-gradient(360deg, rgba(241, 241, 241, 1) 92%, rgba(255, 255, 255, 1) 100%)",
+        "background_gradient": "",
         "text_color": "",
         "heading_color": "",
         "heading_gradient": "",
         "button_background": "",
         "button_text_color": "",
-        "accordion_background": "",
+        "accordion_background": "#f4f5f2",
         "accordion_text_color": ""
       }
     }
   },
   "order": [
-    "slideshow_VAbccy",
-    "media_grid_yN8hUG",
-    "0abc498d-5da9-498c-8a14-c08279278d01",
-    "image_with_text_overlay_eG6RYm",
-    "image_with_text_overlay_aTV3yG",
-    "slideshow",
-    "collection-list",
-    "collection_list_kh9wgV",
-    "featured-collection",
-    "media_grid_yMVLVT",
-    "featured_collection_tY37wX",
-    "image_with_text_overlay_aidbTN",
-    "scrolling-text",
-    "press",
-    "media-grid",
-    "newsletter_M9fTme",
-    "image-with-text-overlay",
-    "text_with_icons_a6AaC4",
-    "faq_xeLtUc"
+    "hero",
+    "categories",
+    "selection",
+    "promo_tiles",
+    "lighting",
+    "banner",
+    "sport",
+    "trust",
+    "faq"
   ]
 }

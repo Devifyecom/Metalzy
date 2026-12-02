@@ -94,7 +94,8 @@
         "few": "{{ count }} dostępne kolory",
         "many": "{{ count }} dostępnych kolorów",
         "other": "{{ count }} dostępne kolorów"
-      }
+      },
+      "product_discount_badge_html": "Oszczędzasz {{ savings }}"
     },
     "gallery": {
       "close": "Zamknij galerię",
@@ -335,7 +336,8 @@
       "save_note": "Zapisz",
       "view_cart": "Zobacz koszyk",
       "checkout": "Przejdź dalej",
-      "we_accept": "Akceptujemy"
+      "we_accept": "Akceptujemy",
+      "secure_payment": "Bezpieczna płatność"
     },
     "order": {
       "product": "Produkt",

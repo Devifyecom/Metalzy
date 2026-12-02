@@ -1,0 +1,300 @@
+{%- comment -%}
+------------------------------------------------------------------------------------------------------------------------
+PRODUCT HIGHLIGHTS
+
+Image-with-text section for the product page. The image is taken from the product's own gallery (so each product shows
+its own lifestyle photo without any manual work), with an optional fixed image as a fallback. Benefits are blocks, and
+specifications are read from the optional "custom.specifications" product metafield (rich text or multi-line text).
+------------------------------------------------------------------------------------------------------------------------
+{%- endcomment -%}
+
+{%- render 'section-spacing-collapsing' -%}
+
+{%- liquid
+  assign highlight_product = product | default: section.settings.product
+  assign media_index = section.settings.media_position | minus: 1
+  assign highlight_media = nil
+
+  if highlight_product != blank
+    assign image_media = highlight_product.media | where: 'media_type', 'image'
+
+    if image_media.size > media_index
+      assign highlight_media = image_media[media_index]
+    else
+      assign highlight_media = image_media.last
+    endif
+  endif
+
+  assign highlight_image = highlight_media.preview_image | default: section.settings.fallback_image
+  assign specifications = highlight_product.metafields.custom.specifications
+-%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    --media-with-text-gap: var(--grid-gutter);
+    --media-with-text-item-grid-template: "media" "content" / auto;
+  }
+
+  @media screen and (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --media-with-text-gap: var(--spacing-12);
+      --media-with-text-item-grid-template: {% if section.settings.image_position == 'start' %}"media content" / minmax(0, 1fr) minmax(0, 1fr){% else %}"content media" / minmax(0, 1fr) minmax(0, 1fr){% endif %};
+    }
+  }
+
+  #shopify-section-{{ section.id }} .product-highlights__list {
+    display: grid;
+    gap: var(--spacing-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  #shopify-section-{{ section.id }} .product-highlights__item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--spacing-4);
+    align-items: start;
+    margin: 0;
+  }
+
+  #shopify-section-{{ section.id }} .product-highlights__icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--rounded-full);
+    background: rgb(var(--accent) / .1);
+    color: rgb(var(--accent));
+  }
+
+  #shopify-section-{{ section.id }} .product-highlights__specs {
+    margin-block-start: var(--spacing-6);
+    padding-block-start: var(--spacing-6);
+    border-block-start: 1px solid rgb(var(--border-color));
+  }
+
+  #shopify-section-{{ section.id }} .media-with-text__media img {
+    aspect-ratio: 1;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+{%- if section.blocks.size > 0 or specifications != blank -%}
+  <div {% render 'section-properties' %}>
+    <media-with-text class="media-with-text">
+      <div class="media-with-text__item">
+        <div class="media-with-text__media rounded" reveal-on-scroll="true">
+          {%- if highlight_image != blank -%}
+            {%- assign image_alt = highlight_image.alt | default: highlight_product.title | escape -%}
+            {{- highlight_image | image_url: width: highlight_image.width | image_tag: loading: 'lazy', alt: image_alt, sizes: '(max-width: 999px) 100vw, 50vw', widths: '300,400,500,600,700,800,1000,1200,1400,1600' -}}
+          {%- else -%}
+            {{- 'image' | placeholder_svg_tag: 'placeholder' -}}
+          {%- endif -%}
+        </div>
+
+        <div {% render 'surface', class: 'media-with-text__content rounded', background: section.settings.content_background, text_color: section.settings.content_text_color %}>
+          <div class="prose" reveal-on-scroll="true">
+            {%- if section.settings.subheading != blank -%}
+              <p class="subheading">{{ section.settings.subheading | escape }}</p>
+            {%- endif -%}
+
+            {%- if section.settings.title != blank -%}
+              <h2 class="h2">{{ section.settings.title | escape }}</h2>
+            {%- endif -%}
+
+            {{- section.settings.content -}}
+
+            {%- if section.blocks.size > 0 -%}
+              <ul class="product-highlights__list" role="list">
+                {%- for block in section.blocks -%}
+                  <li class="product-highlights__item" {{ block.shopify_attributes }}>
+                    <span class="product-highlights__icon">{%- render 'icon' with block.settings.icon, width: 22, height: 22 -%}</span>
+
+                    <div class="v-stack gap-1">
+                      {%- if block.settings.title != blank -%}
+                        <p class="h6">{{ block.settings.title | escape }}</p>
+                      {%- endif -%}
+
+                      {%- if block.settings.content != blank -%}
+                        <div class="text-sm">{{ block.settings.content }}</div>
+                      {%- endif -%}
+                    </div>
+                  </li>
+                {%- endfor -%}
+              </ul>
+            {%- endif -%}
+
+            {%- if specifications != blank -%}
+              <div class="product-highlights__specs">
+                {%- if section.settings.specifications_title != blank -%}
+                  <p class="h5">{{ section.settings.specifications_title | escape }}</p>
+                {%- endif -%}
+
+                {%- if specifications.type == 'rich_text_field' -%}
+                  {{- specifications | metafield_tag -}}
+                {%- else -%}
+                  <p>{{ specifications.value | escape | newline_to_br }}</p>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+    </media-with-text>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Product highlights",
+  "class": "shopify-section--media-with-text",
+  "tag": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "The image is taken from the product gallery. Specifications are shown when the product has a \"custom.specifications\" metafield."
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product (used in the theme editor preview only)"
+    },
+    {
+      "type": "range",
+      "id": "media_position",
+      "label": "Product image to show",
+      "info": "Position in the product gallery. Falls back to the last image if the product has fewer images.",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_image",
+      "label": "Fallback image",
+      "info": "Used when the product has no image."
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Desktop image position",
+      "options": [
+        {
+          "value": "start",
+          "label": "Left"
+        },
+        {
+          "value": "end",
+          "label": "Right"
+        }
+      ],
+      "default": "start"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Why you'll love it"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Content"
+    },
+    {
+      "type": "text",
+      "id": "specifications_title",
+      "label": "Specifications heading",
+      "default": "Specifications"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background gradient"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text"
+    },
+    {
+      "type": "color",
+      "id": "content_background",
+      "label": "Content background"
+    },
+    {
+      "type": "color",
+      "id": "content_text_color",
+      "label": "Content text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Benefit",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "picto-truck", "label": "Truck" },
+            { "value": "picto-return", "label": "Return" },
+            { "value": "picto-lock", "label": "Lock" },
+            { "value": "picto-shield", "label": "Shield" },
+            { "value": "picto-customer-support", "label": "Customer support" },
+            { "value": "picto-validation", "label": "Validation" },
+            { "value": "picto-like", "label": "Like" },
+            { "value": "picto-star", "label": "Star" },
+            { "value": "picto-gift", "label": "Gift" },
+            { "value": "picto-leaf", "label": "Leaf" },
+            { "value": "picto-box", "label": "Box" }
+          ],
+          "default": "picto-validation"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Benefit"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product highlights",
+      "blocks": [
+        { "type": "item" },
+        { "type": "item" },
+        { "type": "item" }
+      ]
+    }
+  ]
+}
+{% endschema %}
